@@ -62,6 +62,10 @@ body.minimal-mode .helper-text {
   display: none;
 }
 
+body.minimal-mode .focus-button:hover #countdownLabel {
+  display: block;
+}
+
 .focus-button {
   width: min(62vmin, 360px);
   height: min(62vmin, 360px);

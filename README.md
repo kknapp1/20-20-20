@@ -10,6 +10,7 @@ Minimal web app that follows the eye-strain rule:
 ## Run
 
 Open [index.html](index.html) in a browser.
+Hosted version: https://kknapp1.github.io/20-20-20/index.html
 
 No build step and no dependencies are required.
 
