@@ -21,9 +21,9 @@ A normal browser tab cannot reliably force itself "always on top".
 Practical options:
 
 1. Open in a small standalone window (Chrome/Edge app mode):  
-   `msedge --app="file:///C:/YLApplicationDevelopment/20-20-20/index.html"`  
+   `msedge --app="https://kknapp1.github.io/20-20-20/index.html"`  
    or  
-   `chrome --app="file:///C:/YLApplicationDevelopment/20-20-20/index.html"`
+   `chrome --app="https://kknapp1.github.io/20-20-20/index.html"`
 2. Use your OS tools (PowerToys Always On Top on Windows) to pin that window above others.
 
 ## Future Improvements
