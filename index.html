@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>20-20-20 Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main
+    class="app"
+    data-start-minimal-mode="false"
+    data-show-minimal-toggle="true"
+    data-minimal-toggle-autohide-seconds="8"
+  >
+    <label id="minimalToggle" class="minimal-toggle">
+      <input id="minimalModeToggle" type="checkbox">
+      <span>Minimal mode</span>
+    </label>
+
+    <button id="focusButton" class="focus-button state-green" type="button" aria-live="polite">
+      <span id="statusLabel">Focus</span>
+      <span id="countdownLabel" class="countdown">20:00</span>
+    </button>
+
+    <p id="helperText" class="helper-text">
+      Every 20 minutes, look 20 feet away for 20 seconds.
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
